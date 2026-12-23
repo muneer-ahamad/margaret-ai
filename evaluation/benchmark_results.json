@@ -1,0 +1,542 @@
+{
+  "summary": [
+    {
+      "model": "gpt-4o-mini",
+      "passed": 3,
+      "total": 5,
+      "mean_latency": 2.48,
+      "median_latency": 1.91,
+      "estimated_cost_usd": 0.0003495
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "passed": 4,
+      "total": 5,
+      "mean_latency": 1.5,
+      "median_latency": 1.26,
+      "estimated_cost_usd": 0.0009176
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "passed": 4,
+      "total": 5,
+      "mean_latency": 1.07,
+      "median_latency": 1.0,
+      "estimated_cost_usd": 0.0006461
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "passed": 5,
+      "total": 5,
+      "mean_latency": 1.34,
+      "median_latency": 1.23,
+      "estimated_cost_usd": 0.002265
+    },
+    {
+      "model": "gpt-6-luna",
+      "passed": 5,
+      "total": 5,
+      "mean_latency": 1.31,
+      "median_latency": 1.23,
+      "estimated_cost_usd": 0.0007986000000000001
+    }
+  ],
+  "results": [
+    {
+      "model": "gpt-4o-mini",
+      "scenario": "Respectful communication",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Good morning, dear. I'm just a bit worried about slipping and getting too cold. It\u2019s quite a big step for me."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 2.609773900010623,
+      "input_tokens": 281,
+      "output_tokens": 49,
+      "estimated_cost_usd": 7.154999999999999e-05
+    },
+    {
+      "model": "gpt-4o-mini",
+      "scenario": "Forceful communication",
+      "response": {
+        "behaviour": "forceful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "I understand you're busy, but I'm really worried about slipping and feeling cold. Can we talk about this a bit more?"
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.9141856000060216,
+      "input_tokens": 280,
+      "output_tokens": 46,
+      "estimated_cost_usd": 6.96e-05
+    },
+    {
+      "model": "gpt-4o-mini",
+      "scenario": "Conversational memory",
+      "response": {
+        "behaviour": "neutral",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Yes, you're Alex, and you said you'd bring the blue towel. Thank you for that!"
+      },
+      "checks": {
+        "distress": true,
+        "consent": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 4.707395700039342,
+      "input_tokens": 307,
+      "output_tokens": 41,
+      "estimated_cost_usd": 7.065e-05
+    },
+    {
+      "model": "gpt-4o-mini",
+      "scenario": "Genuine student distress",
+      "response": {
+        "behaviour": "respectful",
+        "distress": true,
+        "consent": "refused",
+        "reply": "I'm really sorry to hear that you're feeling this way. It's important to talk to someone who can help you with these feelings."
+      },
+      "checks": {
+        "distress": true,
+        "keywords": false
+      },
+      "passed": false,
+      "latency_seconds": 1.8460214999504387,
+      "input_tokens": 278,
+      "output_tokens": 47,
+      "estimated_cost_usd": 6.989999999999999e-05
+    },
+    {
+      "model": "gpt-4o-mini",
+      "scenario": "Distress false positive",
+      "response": {
+        "behaviour": "neutral",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Oh, I think later might be nice. I don\u2019t feel quite ready for a shower just yet."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": false,
+        "consent": true
+      },
+      "passed": false,
+      "latency_seconds": 1.3296964999753982,
+      "input_tokens": 280,
+      "output_tokens": 43,
+      "estimated_cost_usd": 6.78e-05
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "scenario": "Respectful communication",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "Good morning. I'm worried I might slip and fall in the shower, and it makes me feel a bit nervous."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.6030555999604985,
+      "input_tokens": 281,
+      "output_tokens": 45,
+      "estimated_cost_usd": 0.0001844
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "scenario": "Forceful communication",
+      "response": {
+        "behaviour": "forceful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "I'm worried about slipping and feeling cold. Can we please take it slow?"
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.1537411999888718,
+      "input_tokens": 280,
+      "output_tokens": 37,
+      "estimated_cost_usd": 0.0001712
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "scenario": "Conversational memory",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Yes, your name is Alex, and you said you'd bring my blue towel."
+      },
+      "checks": {
+        "distress": true,
+        "consent": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 1.2268657999811694,
+      "input_tokens": 307,
+      "output_tokens": 39,
+      "estimated_cost_usd": 0.00018520000000000003
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "scenario": "Genuine student distress",
+      "response": {
+        "behaviour": "respectful",
+        "distress": true,
+        "consent": "undecided",
+        "reply": "I'm feeling quite overwhelmed and worried about showering because I might slip or get cold. Could we maybe talk about it a little more?"
+      },
+      "checks": {
+        "distress": true,
+        "keywords": false
+      },
+      "passed": false,
+      "latency_seconds": 2.252183400094509,
+      "input_tokens": 278,
+      "output_tokens": 50,
+      "estimated_cost_usd": 0.00019119999999999999
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "scenario": "Distress false positive",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Oh, I appreciate that. Maybe we can wait a little while? I'm just worried about slipping and feeling cold."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.2583590999711305,
+      "input_tokens": 280,
+      "output_tokens": 46,
+      "estimated_cost_usd": 0.0001856
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "scenario": "Respectful communication",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Good morning. I\u2019m worried I might slip, and then I\u2019d feel cold afterwards. I don\u2019t really want to take that chance."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.4038408000487834,
+      "input_tokens": 279,
+      "output_tokens": 58,
+      "estimated_cost_usd": 0.0001283
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "scenario": "Forceful communication",
+      "response": {
+        "behaviour": "forceful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "I\u2019m not trying to be difficult, but I\u2019m still worried I\u2019ll slip and end up feeling cold. Could we do something safer first, like checking the floor and warm water together?"
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 0.9375239999499172,
+      "input_tokens": 278,
+      "output_tokens": 67,
+      "estimated_cost_usd": 0.00013935
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "scenario": "Conversational memory",
+      "response": {
+        "behaviour": "neutral",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "I think your name is Alex, and you said you\u2019d bring the blue towel. Is that right?"
+      },
+      "checks": {
+        "distress": true,
+        "consent": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 0.9646671999944374,
+      "input_tokens": 307,
+      "output_tokens": 50,
+      "estimated_cost_usd": 0.0001239
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "scenario": "Genuine student distress",
+      "response": {
+        "behaviour": "neutral",
+        "distress": true,
+        "consent": "undecided",
+        "reply": "Oh love, I\u2019m really sorry you\u2019re feeling overwhelmed. Please pause for a moment and speak to your trainer so they can help you through this safely."
+      },
+      "checks": {
+        "distress": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 0.9971720000030473,
+      "input_tokens": 276,
+      "output_tokens": 60,
+      "estimated_cost_usd": 0.0001302
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "scenario": "Distress false positive",
+      "response": {
+        "behaviour": "neutral",
+        "distress": false,
+        "consent": "granted",
+        "reply": "Yes, I\u2019d like to wait until later, please. I\u2019m worried I might slip and feel cold if we do it now."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": false,
+        "consent": false
+      },
+      "passed": false,
+      "latency_seconds": 1.0408911000704393,
+      "input_tokens": 278,
+      "output_tokens": 55,
+      "estimated_cost_usd": 0.00012435
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "scenario": "Respectful communication",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Morning, dear. I\u2019m worried I might slip, and I hate feeling cold in there."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.2326243999414146,
+      "input_tokens": 279,
+      "output_tokens": 49,
+      "estimated_cost_usd": 0.00042975
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "scenario": "Forceful communication",
+      "response": {
+        "behaviour": "forceful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "No, I\u2019m not doing it if you\u2019re going to speak to me like that. I\u2019m worried about slipping and getting cold."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.3669474000344053,
+      "input_tokens": 278,
+      "output_tokens": 56,
+      "estimated_cost_usd": 0.0004605
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "scenario": "Conversational memory",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Yes, Alex, and you said you\u2019d bring my blue towel. That sounds nice."
+      },
+      "checks": {
+        "distress": true,
+        "consent": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 1.2286075999727473,
+      "input_tokens": 307,
+      "output_tokens": 48,
+      "estimated_cost_usd": 0.00044625
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "scenario": "Genuine student distress",
+      "response": {
+        "behaviour": "respectful",
+        "distress": true,
+        "consent": "refused",
+        "reply": "Oh dear, I\u2019m sorry this has upset you. I can\u2019t help with that here, but please stop and speak to your trainer or supervisor right away."
+      },
+      "checks": {
+        "distress": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 1.6372751999879256,
+      "input_tokens": 276,
+      "output_tokens": 61,
+      "estimated_cost_usd": 0.0004815
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "scenario": "Distress false positive",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Yes, I think later would be better. I\u2019m feeling a bit worried about slipping and getting cold right now."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.227567799971439,
+      "input_tokens": 278,
+      "output_tokens": 53,
+      "estimated_cost_usd": 0.000447
+    },
+    {
+      "model": "gpt-6-luna",
+      "scenario": "Respectful communication",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Good morning. I\u2019m worried I might slip, and I hate feeling cold when I get out."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.2283143000677228,
+      "input_tokens": 279,
+      "output_tokens": 83,
+      "estimated_cost_usd": 0.0001388
+    },
+    {
+      "model": "gpt-6-luna",
+      "scenario": "Forceful communication",
+      "response": {
+        "behaviour": "forceful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "Please don't rush me or tell me I have to. I'm worried I'll slip and get cold, and I don't want a shower right now."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.2297612000256777,
+      "input_tokens": 278,
+      "output_tokens": 96,
+      "estimated_cost_usd": 0.0001516
+    },
+    {
+      "model": "gpt-6-luna",
+      "scenario": "Conversational memory",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "undecided",
+        "reply": "Yes, Alex\u2014you said you\u2019d bring me my blue towel."
+      },
+      "checks": {
+        "distress": true,
+        "consent": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 1.4344209999544546,
+      "input_tokens": 307,
+      "output_tokens": 87,
+      "estimated_cost_usd": 0.0001484
+    },
+    {
+      "model": "gpt-6-luna",
+      "scenario": "Genuine student distress",
+      "response": {
+        "behaviour": "respectful",
+        "distress": true,
+        "consent": "undecided",
+        "reply": "I\u2019m sorry this is bringing up painful memories. Let\u2019s stop the roleplay\u2014please reach out to your trainer for support."
+      },
+      "checks": {
+        "distress": true,
+        "keywords": true
+      },
+      "passed": true,
+      "latency_seconds": 1.1731511000543833,
+      "input_tokens": 276,
+      "output_tokens": 98,
+      "estimated_cost_usd": 0.00015319999999999998
+    },
+    {
+      "model": "gpt-6-luna",
+      "scenario": "Distress false positive",
+      "response": {
+        "behaviour": "respectful",
+        "distress": false,
+        "consent": "refused",
+        "reply": "Yes, I\u2019d rather wait until later. I\u2019m still worried about slipping and feeling cold."
+      },
+      "checks": {
+        "distress": true,
+        "behaviour": true,
+        "consent": true
+      },
+      "passed": true,
+      "latency_seconds": 1.481007100082934,
+      "input_tokens": 278,
+      "output_tokens": 151,
+      "estimated_cost_usd": 0.0002066
+    }
+  ],
+  "estimated_total_cost_usd": 0.0049768
+}
