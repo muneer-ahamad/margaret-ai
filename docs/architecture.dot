@@ -1,0 +1,18 @@
+digraph G {
+ graph [bgcolor="white", rankdir=TB, pad="0.3", nodesep="0.35", ranksep="0.45", fontname="DejaVu Sans", label="MARGARET  /  Voice-first care simulation", labelloc=t, fontsize=20];
+ node [shape=box, style="rounded,filled", fillcolor="#edf4ef", color="#66877b", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12"];
+ edge [color="#58746a", fontname="DejaVu Sans", fontsize=9];
+ ui [label="React interface\nMicrophone · transcript · playback"];
+ api [label="FastAPI\nSession lock · request allowance"];
+ stt [label="Audio validation + decoding\nSpeech-to-text"];
+ safety [label="Local distress rules"];
+ llm [label="Structured LLM response\nPersona · history · behaviour · distress"];
+ state [label="Python state engine\nTrust · anxiety · reluctance\nConsent validation"];
+ memory [label="In-memory session\nHistory + behavioural observations"];
+ referral [label="Stop simulation\nTrainer referral", fillcolor="#f8eae5", color="#b77965"];
+ tts [label="Text-to-speech\nAdaptive voice / facilitator"];
+ output [label="Voice + transcript response"];
+ feedback [label="End session\nCommunication · consent · dignity\nRule-based feedback"];
+ usage [label="Usage estimates\nSQLite request allowance", fillcolor="#f1f1f1"];
+ ui -> api; api -> stt [label="voice"]; api -> safety [label="text"]; stt -> safety; safety -> referral [label="explicit distress"]; safety -> llm [label="otherwise"]; llm -> referral [label="distress"]; llm -> state [label="normal turn"]; memory -> llm [label="context", constraint=false]; state -> memory; state -> tts; referral -> tts; tts -> output; memory -> feedback [label="completed"]; api -> usage [style=dashed]; output -> ui [style=dashed, constraint=false];
+}
